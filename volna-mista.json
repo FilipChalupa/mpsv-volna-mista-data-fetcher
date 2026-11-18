@@ -1,5 +1,1230 @@
 [
   {
+    "portalId": 67259845,
+    "id": "VolneMisto/67259845",
+    "referencniCislo": "33151560797",
+    "azylant": false,
+    "cizinecMimoEu": true,
+    "datumVlozeni": "2026-05-14T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T22:01:54.907Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 22400,
+    "modraKarta": false,
+    "pocetHodinTydne": 40,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "Řidiči os. a malých dodáv. automobilů (kromě taxi a ř. ZDS)"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-06-01",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "kontakt - n2o.info@seznam.cz\r\n\r\n\r\nŘP - B"
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": true,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/bezVzdel"
+    },
+    "smennost": {
+      "id": "Smennost/deleneSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/obec"
+      },
+      "obec": {
+        "id": "Obec/554782"
+      },
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "N2O s.r.o. - PRAHA",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": null,
+            "cisloOrientacni": null,
+            "dodatekAdresy": "Praha",
+            "kodAdresnihoMista": null,
+            "psc": null,
+            "typCislaDomovniho": null,
+            "kraj": {
+              "id": "Kraj/19"
+            },
+            "okres": null,
+            "obec": {
+              "id": "Obec/554782"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": null,
+            "nazevCastiObce": null,
+            "ulice": null
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "29496578",
+      "nazev": "N2O s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/ABA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": null,
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "n2o.info@seznam.cz",
+        "telefon": null,
+        "jmeno": "-",
+        "prijmeni": "Adm",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "N2O s.r.o.",
+        "adresa": {
+          "cisloDomovni": 689,
+          "cisloOrientacni": "7",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 22181172,
+          "psc": "16000",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/19"
+          },
+          "okres": {
+            "id": "Okres/9999"
+          },
+          "obec": {
+            "id": "Obec/554782"
+          },
+          "mestskyObvodMestskaCast": {
+            "id": "MestskyObvodMestskaCast/500178"
+          },
+          "mestskyObvodVPraze": {
+            "id": "MestskyObvodVPraze/60"
+          },
+          "castObce": {
+            "id": "CastObce/490024"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Uralská"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67311078,
+    "id": "VolneMisto/67311078",
+    "referencniCislo": "35128667759",
+    "azylant": false,
+    "cizinecMimoEu": false,
+    "datumVlozeni": "2026-11-16T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T16:31:55.517Z",
+    "mesicniMzdaDo": 28100,
+    "mesicniMzdaOd": 28100,
+    "modraKarta": false,
+    "pocetHodinTydne": 40,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "ŘIDIČ (m/ž)"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-12-14",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "Do naší moderní prádelny hledáme spolehlivého ŘIDIČE dodávky na zkrácený úvazek.\n     HLAVNÍ NÁPLNÍ práce je každodenní rozvoz čistého prádla ke klientům a svoz špinavého prádla zpět do prádelny. Součástí práce řidiče je nakládání a vykládání prádla, předávání dodacích listů a základní komunikaci se zákazníky. Rozvozy probíhají v rámci Jihočeského kraje.\n     NABÍZÍME dlouhodobou a stabilní práci u české firmy, která na trhu působí více než 27 let. Pracovní doba od pondělí do pátku, od 6:00 do 12:30, celkem 30 hodin týdně. Za tuto práci nabízíme hrubou mzdu 21 400 Kč měsíčně.\n     Mezi BENEFITY patří příspěvek na stravování, sport a relaxaci, zdarma pracovní oblečení a obuv, a po roce možnost příspěvku na penzijní spoření.\n     Práce je vhodná i pro osoby se zdravotním znevýhodněním (OZP nebo OZZ). Požadujeme fyzickou zdatnost, příjemné a slušné vystupování, pečlivost, spolehlivost, dochvilnost, čistý trestní rejstřík, platný řidičský průkaz skupiny B, praxi s řízením dodávky.\n     Zájemce prosíme o zaslání životopisu na e-mail job@kvalita.com. Vybrané uchazeče budeme kontaktovat. Nástup je možný ihned nebo podle dohody."
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": false,
+    "expirace": "2027-02-28",
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/obec"
+      },
+      "obec": {
+        "id": "Obec/544256"
+      },
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": null
+    },
+    "zamestnavatel": {
+      "ico": "26108313",
+      "nazev": "KVALITA náhradní plnění s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/zkraceny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/znevyhod"
+      },
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      },
+      {
+        "id": "VhodnostProTypZamestnance/OZP3"
+      },
+      {
+        "id": "VhodnostProTypZamestnance/OZP2"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/CBA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": [
+      {
+        "dovednost": {
+          "id": "Dovednost/91"
+        },
+        "popis": ""
+      }
+    ],
+    "pozadovanaJazykovaZnalost": [
+      {
+        "urovenZnalosti": {
+          "id": "UrovenZnalostiJazyka/akt"
+        },
+        "jazyk": {
+          "id": "Jazyk/ceJ"
+        },
+        "popis": ""
+      }
+    ],
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "job@kvalita.com",
+        "telefon": "777773112",
+        "jmeno": "Veronika",
+        "prijmeni": "Radouchová",
+        "titulPredJmenem": "Bc.",
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": "pracovník klientského servisu - perso"
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "KVALITA náhradní plnění s.r.o.",
+        "adresa": {
+          "cisloDomovni": 383,
+          "cisloOrientacni": "17",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 25288237,
+          "psc": "37001",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/35"
+          },
+          "okres": {
+            "id": "Okres/3301"
+          },
+          "obec": {
+            "id": "Obec/544256"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/403911"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Dvořákova"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67311158,
+    "id": "VolneMisto/67311158",
+    "referencniCislo": "35207670767",
+    "azylant": false,
+    "cizinecMimoEu": false,
+    "datumVlozeni": "2026-11-16T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T15:39:11.960Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 196,
+    "modraKarta": false,
+    "pocetHodinTydne": 40,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "Řidič/ka"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-12-01",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "Náplň práce:\n•\tsvoz biologického materiálu od spolupracujících klientů\n•\túdržba svěřeného vozidla\n•       převoz skladových zásob mezi pobočkami, manipulace s břemeny \n•       údržba prostor pro skladování\n\nNabízíme:\n•\trůznorodou a zajímavou práci u stabilní společnosti ve zdravotnictví\n•\tstravenkový paušál a benefity\n•\t20 dní dovolené \n•\tpřátelský kolektiv\n•\tfiremní akce\n•\tpracovní doba 6:45 - 15:15\n\nOčekáváme od Vás:\n•\tvhodné i pro absolventy\n•\tsamostatnost,\n•\tzodpovědnost,\n•\tpečlivost a smysl pro detail,\n•\tkomunikativnost a příjemné vystupování\n•\tvhodné pro fyzicky zdatné uchazeče\n\nVýhody:\n- 13. plat, stravenkový paušál, 20 dní dovolené, profesní příplatky\n\nV případě zájmu kontaktovat e-mailem."
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": false,
+    "expirace": "2026-11-27",
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/hod"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": "doprava@labin.cz",
+          "nazev": "Lab In - Institut laboratorní medicíny, s.r.o. - 000",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 1098,
+            "cisloOrientacni": "10",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 20739311,
+            "psc": "36001",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/51"
+            },
+            "okres": {
+              "id": "Okres/3403"
+            },
+            "obec": {
+              "id": "Obec/554961"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/405761"
+            },
+            "ulice": {
+              "nazev": "Bezručova"
+            }
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "25230271",
+      "nazev": "Lab In - Institut laboratorní medicíny, s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      },
+      {
+        "id": "VhodnostProTypZamestnance/absol"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/KVA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": [
+      {
+        "dovednost": {
+          "id": "Dovednost/91"
+        },
+        "popis": null
+      }
+    ],
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "doprava@labin.cz",
+        "telefon": null,
+        "jmeno": "Šimon",
+        "prijmeni": "Kubín",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "Lab In - Institut laboratorní medicíny, s.r.o. - 004",
+        "adresa": {
+          "cisloDomovni": 636,
+          "cisloOrientacni": "",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 20718314,
+          "psc": "36221",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/51"
+          },
+          "okres": {
+            "id": "Okres/3403"
+          },
+          "obec": {
+            "id": "Obec/555380"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/405621"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Závodu míru"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67311066,
+    "id": "VolneMisto/67311066",
+    "referencniCislo": "35206800774",
+    "azylant": false,
+    "cizinecMimoEu": true,
+    "datumVlozeni": "2026-11-16T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T14:03:21.107Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 24900,
+    "modraKarta": false,
+    "pocetHodinTydne": null,
+    "pocetMist": 3,
+    "pozadovanaProfese": {
+      "cs": "řidič sk. B, řidič sk. B+E"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-11-16",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "řidič. průkaz sk. B, řidič. průkaz sk. B+E"
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": true,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/pruznaPd"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "BODY TRANS, s.r.o.",
+          "telefon": "602364436",
+          "adresa": {
+            "cisloDomovni": 1727,
+            "cisloOrientacni": "",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 21595861,
+            "psc": "51101",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/78"
+            },
+            "okres": {
+              "id": "Okres/3608"
+            },
+            "obec": {
+              "id": "Obec/577626"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/411019"
+            },
+            "ulice": {
+              "nazev": "Studentská"
+            }
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "05174881",
+      "nazev": "BODY TRANS, s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/SMA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": [
+      {
+        "dovednost": {
+          "id": "Dovednost/95"
+        },
+        "popis": null
+      },
+      {
+        "dovednost": {
+          "id": "Dovednost/91"
+        },
+        "popis": null
+      }
+    ],
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "milos.landys@bodycolor.cz",
+        "telefon": null,
+        "jmeno": "Miloš",
+        "prijmeni": "Landyš",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "BODY TRANS, s.r.o.",
+        "adresa": {
+          "cisloDomovni": 1727,
+          "cisloOrientacni": "",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 21595861,
+          "psc": "51101",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/78"
+          },
+          "okres": {
+            "id": "Okres/3608"
+          },
+          "obec": {
+            "id": "Obec/577626"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/411019"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Studentská"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67301546,
+    "id": "VolneMisto/67301546",
+    "referencniCislo": "35120700761",
+    "azylant": false,
+    "cizinecMimoEu": false,
+    "datumVlozeni": "2026-10-12T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T13:22:42.820Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 200,
+    "modraKarta": false,
+    "pocetHodinTydne": 20,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "řidič/ka"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-11-17",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "Řidičský průkaz sk. B, závoz mléčných výrobků, jedná se o jeden den v týdnu ( buď ve středu, ve čtvrtek nebo v pátek)\nOsobní kontakt možný po předchozí telefonické domluvě."
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": false,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/hod"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "MAFITA s.r.o. - pracoviště",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 4346,
+            "cisloOrientacni": "",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": null,
+            "psc": "58001",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": null,
+            "okres": null,
+            "obec": {
+              "id": "Obec/568414"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": null,
+            "nazevCastiObce": "Havlíčkův Brod",
+            "ulice": {
+              "nazev": "Bratříků"
+            }
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "11944773",
+      "nazev": "MAFITA s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/dpp"
+      },
+      {
+        "id": "PracovnepravniVztah/dpc"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/HBA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": [
+      {
+        "dovednost": {
+          "id": "Dovednost/91"
+        },
+        "popis": null
+      }
+    ],
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "prace@mafita.cz",
+        "telefon": "777275150",
+        "jmeno": "Oldřich",
+        "prijmeni": "Bureš",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "MAFITA s.r.o. - pracoviště",
+        "adresa": {
+          "cisloDomovni": 4346,
+          "cisloOrientacni": "",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": null,
+          "psc": "58001",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": null,
+          "okres": null,
+          "obec": {
+            "id": "Obec/568414"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": null,
+          "nazevCastiObce": "Havlíčkův Brod",
+          "ulice": {
+            "nazev": "Bratříků"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67263381,
+    "id": "VolneMisto/67263381",
+    "referencniCislo": "33215640743",
+    "azylant": false,
+    "cizinecMimoEu": false,
+    "datumVlozeni": "2026-05-29T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T13:22:42.083Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 16800,
+    "modraKarta": false,
+    "pocetHodinTydne": 30,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "Řidiči B + pomocné práce (m/ž)"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-11-16",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "pozice vyhrazená pro OZP\r\nřidičský průkaz sk.B\r\npraxe v oboru výhodou, není však podmínkou\r\nkomunikativnost, spolehlivost, samostatnost\r\nprvní pracovní smlouva na dobu určitou, v případě spokojenosti automatické prodloužení\r\npodnikové stravování\r\npracovní doba PO - PÁ, ranní směna\r\nkontakt:tel.: 602434197 (po-pá 8-14 hod), e-mail: prace@verejnestravovanicz.cz"
+    },
+    "urlAdresa": "https://verejnestravovanicz.cz/pracovni-prilezitost/",
+    "zamestnaneckaKarta": false,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "Veřejné stravování Louny s.r.o.",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 2775,
+            "cisloOrientacni": "",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 26448939,
+            "psc": "44001",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/60"
+            },
+            "okres": {
+              "id": "Okres/3507"
+            },
+            "obec": {
+              "id": "Obec/565971"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/409111"
+            },
+            "ulice": {
+              "nazev": "Husova"
+            }
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "05475473",
+      "nazev": "Veřejné stravování Louny s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/zkraceny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/OZP2"
+      },
+      {
+        "id": "VhodnostProTypZamestnance/OZP3"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/LNA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": null,
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "prace@verejnestravovanicz.cz",
+        "telefon": "602434197",
+        "jmeno": "Michaela Ruknerová",
+        "prijmeni": "Michal Karvaj",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "Veřejné stravování Louny s.r.o.",
+        "adresa": {
+          "cisloDomovni": 2775,
+          "cisloOrientacni": "",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 26448939,
+          "psc": "44001",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/60"
+          },
+          "okres": {
+            "id": "Okres/3507"
+          },
+          "obec": {
+            "id": "Obec/565971"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/409111"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Husova"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67306571,
+    "id": "VolneMisto/67306571",
+    "referencniCislo": "35166330725",
+    "azylant": false,
+    "cizinecMimoEu": true,
+    "datumVlozeni": "2026-10-29T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T09:47:53.203Z",
+    "mesicniMzdaDo": null,
+    "mesicniMzdaOd": 24400,
+    "modraKarta": false,
+    "pocetHodinTydne": 40,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "řidič/skladník"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-10-29",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "Řidič/skladník\nŘP sk. B\nKontakt: e-mailem"
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": true,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "Toprak-Abi s.r.o.",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 2514,
+            "cisloOrientacni": "16",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 17839181,
+            "psc": "40001",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/60"
+            },
+            "okres": {
+              "id": "Okres/3510"
+            },
+            "obec": {
+              "id": "Obec/554804"
+            },
+            "mestskyObvodMestskaCast": {
+              "id": "MestskyObvodMestskaCast/567892"
+            },
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/409405"
+            },
+            "ulice": {
+              "nazev": "Čajkovského"
+            }
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "21878951",
+      "nazev": "Toprak-Abi s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/ULA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": null,
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "kontehkaterina@gmail.com",
+        "telefon": null,
+        "jmeno": "Kateřina",
+        "prijmeni": "Konteh",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "Toprak-Abi s.r.o.",
+        "adresa": {
+          "cisloDomovni": 2514,
+          "cisloOrientacni": "16",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 17839181,
+          "psc": "40001",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/60"
+          },
+          "okres": {
+            "id": "Okres/3510"
+          },
+          "obec": {
+            "id": "Obec/554804"
+          },
+          "mestskyObvodMestskaCast": {
+            "id": "MestskyObvodMestskaCast/567892"
+          },
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/409405"
+          },
+          "nazevCastiObce": null,
+          "ulice": {
+            "nazev": "Čajkovského"
+          }
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67310906,
+    "id": "VolneMisto/67310906",
+    "referencniCislo": "35205150707",
+    "azylant": false,
+    "cizinecMimoEu": true,
+    "datumVlozeni": "2026-11-13T00:00:00.000Z",
+    "datumZmeny": "2026-11-16T09:32:08.287Z",
+    "mesicniMzdaDo": 50000,
+    "mesicniMzdaOd": 35000,
+    "modraKarta": false,
+    "pocetHodinTydne": 40,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "Řidiči osobních a malých dodávkových automobilů (kromě taxikářů a řidičů zdravotnické dopravní služby (m+ž)"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-11-16",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": null,
+    "urlAdresa": null,
+    "zamestnaneckaKarta": true,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/usoSMatVyuc"
+    },
+    "smennost": {
+      "id": "Smennost/jednoSm"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/anoeu"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "pracoviště Nová Ves",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 496,
+            "cisloOrientacni": "",
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 80136383,
+            "psc": "25063",
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/27"
+            },
+            "okres": {
+              "id": "Okres/3209"
+            },
+            "obec": {
+              "id": "Obec/538558"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/105414"
+            },
+            "ulice": null
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "06551181",
+      "nazev": "Runja Agri s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/PYA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": null,
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "runjaagri@gmail.com",
+        "telefon": "775342222",
+        "jmeno": "Ivan",
+        "prijmeni": "Komorskyj",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "pracoviště Nová Ves",
+        "adresa": {
+          "cisloDomovni": 496,
+          "cisloOrientacni": "",
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 80136383,
+          "psc": "25063",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/27"
+          },
+          "okres": {
+            "id": "Okres/3209"
+          },
+          "obec": {
+            "id": "Obec/538558"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/105414"
+          },
+          "nazevCastiObce": null,
+          "ulice": null
+        }
+      }
+    }
+  },
+  {
     "portalId": 67310799,
     "id": "VolneMisto/67310799",
     "referencniCislo": "35204210777",
@@ -4984,156 +6209,6 @@
           "nazevCastiObce": null,
           "ulice": {
             "nazev": "Zbraslavská"
-          }
-        }
-      }
-    }
-  },
-  {
-    "portalId": 67301546,
-    "id": "VolneMisto/67301546",
-    "referencniCislo": "35120700761",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-10-12T00:00:00.000Z",
-    "datumZmeny": "2026-11-09T09:17:42.000Z",
-    "mesicniMzdaDo": null,
-    "mesicniMzdaOd": 200,
-    "modraKarta": false,
-    "pocetHodinTydne": 20,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "řidič/ka"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-11-10",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "Řidičský průkaz sk. B, závoz mléčných výrobků, jedná se o jeden den v týdnu ( buď ve středu, ve čtvrtek nebo v pátek)\nOsobní kontakt možný po předchozí telefonické domluvě."
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/jednoSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/hod"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "MAFITA s.r.o. - pracoviště",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": 4346,
-            "cisloOrientacni": "",
-            "dodatekAdresy": null,
-            "kodAdresnihoMista": null,
-            "psc": "58001",
-            "typCislaDomovniho": {
-              "id": "TypStavebnihoObjektu/1"
-            },
-            "kraj": null,
-            "okres": null,
-            "obec": {
-              "id": "Obec/568414"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": null,
-            "nazevCastiObce": "Havlíčkův Brod",
-            "ulice": {
-              "nazev": "Bratříků"
-            }
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "11944773",
-      "nazev": "MAFITA s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/dpp"
-      },
-      {
-        "id": "PracovnepravniVztah/dpc"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/HBA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": [
-      {
-        "dovednost": {
-          "id": "Dovednost/91"
-        },
-        "popis": null
-      }
-    ],
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "prace@mafita.cz",
-        "telefon": "777275150",
-        "jmeno": "Oldřich",
-        "prijmeni": "Bureš",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "MAFITA s.r.o. - pracoviště",
-        "adresa": {
-          "cisloDomovni": 4346,
-          "cisloOrientacni": "",
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": null,
-          "psc": "58001",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": null,
-          "okres": null,
-          "obec": {
-            "id": "Obec/568414"
-          },
-          "mestskyObvodMestskaCast": null,
-          "mestskyObvodVPraze": null,
-          "castObce": null,
-          "nazevCastiObce": "Havlíčkův Brod",
-          "ulice": {
-            "nazev": "Bratříků"
           }
         }
       }
@@ -10271,161 +11346,6 @@
           "nazevCastiObce": null,
           "ulice": {
             "nazev": "Jaurisova"
-          }
-        }
-      }
-    }
-  },
-  {
-    "portalId": 67306571,
-    "id": "VolneMisto/67306571",
-    "referencniCislo": "35166330725",
-    "azylant": false,
-    "cizinecMimoEu": true,
-    "datumVlozeni": "2026-10-29T00:00:00.000Z",
-    "datumZmeny": "2026-10-29T17:26:54.030Z",
-    "mesicniMzdaDo": null,
-    "mesicniMzdaOd": 24400,
-    "modraKarta": false,
-    "pocetHodinTydne": 40,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "řidič/skladník"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-10-29",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "Řidič/skladník\nŘP sk. B\nKontakt: e-mailem"
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": true,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/jednoSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "Toprak-Abi s.r.o.",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": 2514,
-            "cisloOrientacni": "16",
-            "dodatekAdresy": null,
-            "kodAdresnihoMista": 17839181,
-            "psc": "40001",
-            "typCislaDomovniho": {
-              "id": "TypStavebnihoObjektu/1"
-            },
-            "kraj": {
-              "id": "Kraj/60"
-            },
-            "okres": {
-              "id": "Okres/3510"
-            },
-            "obec": {
-              "id": "Obec/554804"
-            },
-            "mestskyObvodMestskaCast": {
-              "id": "MestskyObvodMestskaCast/567892"
-            },
-            "mestskyObvodVPraze": null,
-            "castObce": {
-              "id": "CastObce/409405"
-            },
-            "ulice": {
-              "nazev": "Čajkovského"
-            }
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "21878951",
-      "nazev": "Toprak-Abi s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/plny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/ULA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "kontehkaterina@gmail.com",
-        "telefon": null,
-        "jmeno": "Kateřina",
-        "prijmeni": "Konteh",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "Toprak-Abi s.r.o.",
-        "adresa": {
-          "cisloDomovni": 2514,
-          "cisloOrientacni": "16",
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 17839181,
-          "psc": "40001",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/60"
-          },
-          "okres": {
-            "id": "Okres/3510"
-          },
-          "obec": {
-            "id": "Obec/554804"
-          },
-          "mestskyObvodMestskaCast": {
-            "id": "MestskyObvodMestskaCast/567892"
-          },
-          "mestskyObvodVPraze": null,
-          "castObce": {
-            "id": "CastObce/409405"
-          },
-          "nazevCastiObce": null,
-          "ulice": {
-            "nazev": "Čajkovského"
           }
         }
       }
@@ -39681,160 +40601,6 @@
     }
   },
   {
-    "portalId": 67263381,
-    "id": "VolneMisto/67263381",
-    "referencniCislo": "33215640743",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-05-29T00:00:00.000Z",
-    "datumZmeny": "2026-08-25T19:12:58.000Z",
-    "mesicniMzdaDo": null,
-    "mesicniMzdaOd": 16800,
-    "modraKarta": false,
-    "pocetHodinTydne": 30,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "Řidiči B + pomocné práce (m/ž)"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-09-01",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "pozice vyhrazená pro OZP\nřidičský průkaz sk.B\npraxe v oboru výhodou, není však podmínkou\nkomunikativnost, spolehlivost, samostatnost\nprvní pracovní smlouva na dobu určitou, v případě spokojenosti automatické prodloužení\npodnikové stravování\npracovní doba PO - PÁ, ranní směna\nkontakt:tel.: 602434197 (po-pá 8-14 hod), e-mail: prace@verejnestravovanicz.cz"
-    },
-    "urlAdresa": "https://verejnestravovanicz.cz/pracovni-prilezitost/",
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/jednoSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "Veřejné stravování Louny s.r.o.",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": 2775,
-            "cisloOrientacni": "",
-            "dodatekAdresy": null,
-            "kodAdresnihoMista": 26448939,
-            "psc": "44001",
-            "typCislaDomovniho": {
-              "id": "TypStavebnihoObjektu/1"
-            },
-            "kraj": {
-              "id": "Kraj/60"
-            },
-            "okres": {
-              "id": "Okres/3507"
-            },
-            "obec": {
-              "id": "Obec/565971"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": {
-              "id": "CastObce/409111"
-            },
-            "ulice": {
-              "nazev": "Husova"
-            }
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "05475473",
-      "nazev": "Veřejné stravování Louny s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/zkraceny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/OZP2"
-      },
-      {
-        "id": "VhodnostProTypZamestnance/OZP3"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/LNA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "prace@verejnestravovanicz.cz",
-        "telefon": "602434197",
-        "jmeno": "Michaela Ruknerová",
-        "prijmeni": "Michal Karvaj,",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "Veřejné stravování Louny s.r.o.",
-        "adresa": {
-          "cisloDomovni": 2775,
-          "cisloOrientacni": null,
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 26448939,
-          "psc": "44001",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/60"
-          },
-          "okres": {
-            "id": "Okres/3507"
-          },
-          "obec": {
-            "id": "Obec/565971"
-          },
-          "mestskyObvodMestskaCast": null,
-          "mestskyObvodVPraze": null,
-          "castObce": {
-            "id": "CastObce/409111"
-          },
-          "nazevCastiObce": null,
-          "ulice": {
-            "nazev": "Husova"
-          }
-        }
-      }
-    }
-  },
-  {
     "portalId": 67287497,
     "id": "VolneMisto/67287497",
     "referencniCislo": "33650520746",
@@ -41354,160 +42120,6 @@
     }
   },
   {
-    "portalId": 67270569,
-    "id": "VolneMisto/67270569",
-    "referencniCislo": "17907730758",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-06-24T00:00:00.000Z",
-    "datumZmeny": "2026-08-20T21:14:40.000Z",
-    "mesicniMzdaDo": 50000,
-    "mesicniMzdaOd": 35000,
-    "modraKarta": false,
-    "pocetHodinTydne": null,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "Řidiči  B+E v mezinárodní dopravě (dodávka+přívěs)"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-09-15",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "Požadujeme: minimálně základní vzdělání, řidičské oprávnění sk. B+E, praxe v řízení dodávky s přívěsem výhodou, spolehlivost, samostatnost, zodpovědný přístup ke svěřené technice a nákladu."
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/pruznaPd"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "DH delivery s.r.o.",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": 760,
-            "cisloOrientacni": null,
-            "dodatekAdresy": null,
-            "kodAdresnihoMista": 27473465,
-            "psc": null,
-            "typCislaDomovniho": {
-              "id": "TypStavebnihoObjektu/1"
-            },
-            "kraj": {
-              "id": "Kraj/124"
-            },
-            "okres": {
-              "id": "Okres/3805"
-            },
-            "obec": {
-              "id": "Obec/500852"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": {
-              "id": "CastObce/6432"
-            },
-            "ulice": null
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "29395747",
-      "nazev": "DH delivery s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/plny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/OLA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": [
-      {
-        "dovednost": {
-          "id": "Dovednost/95"
-        },
-        "popis": "Řidičský průkaz - řízení dodávky s přívěsem - skupina B+E"
-      }
-    ],
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "info@dhdelivery.cz",
-        "telefon": "775709595",
-        "jmeno": "Tomáš",
-        "prijmeni": "Hron",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "DH delivery s.r.o.",
-        "adresa": {
-          "cisloDomovni": 760,
-          "cisloOrientacni": null,
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 27473465,
-          "psc": "78314",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/124"
-          },
-          "okres": {
-            "id": "Okres/3805"
-          },
-          "obec": {
-            "id": "Obec/500852"
-          },
-          "mestskyObvodMestskaCast": null,
-          "mestskyObvodVPraze": null,
-          "castObce": {
-            "id": "CastObce/6432"
-          },
-          "nazevCastiObce": null,
-          "ulice": null
-        }
-      }
-    }
-  },
-  {
     "portalId": 67269849,
     "id": "VolneMisto/67269849",
     "referencniCislo": "17905590744",
@@ -41619,6 +42231,160 @@
           "id": "Dovednost/91"
         },
         "popis": null
+      }
+    ],
+    "pozadovanaJazykovaZnalost": null,
+    "pozadovanePovolani": null,
+    "pozadovaneVzdelani": null,
+    "prvniKontaktSeZamestnavatelem": {
+      "komuSeHlasit": {
+        "email": "info@dhdelivery.cz",
+        "telefon": "775709595",
+        "jmeno": "Tomáš",
+        "prijmeni": "Hron",
+        "titulPredJmenem": null,
+        "titulZaJmenem": null,
+        "poziceVeSpolecnosti": null
+      },
+      "kdeSeHlasit": {
+        "email": null,
+        "telefon": null,
+        "mistoKontaktu": "DH delivery s.r.o.",
+        "adresa": {
+          "cisloDomovni": 760,
+          "cisloOrientacni": null,
+          "dodatekAdresy": null,
+          "kodAdresnihoMista": 27473465,
+          "psc": "78314",
+          "typCislaDomovniho": {
+            "id": "TypStavebnihoObjektu/1"
+          },
+          "kraj": {
+            "id": "Kraj/124"
+          },
+          "okres": {
+            "id": "Okres/3805"
+          },
+          "obec": {
+            "id": "Obec/500852"
+          },
+          "mestskyObvodMestskaCast": null,
+          "mestskyObvodVPraze": null,
+          "castObce": {
+            "id": "CastObce/6432"
+          },
+          "nazevCastiObce": null,
+          "ulice": null
+        }
+      }
+    }
+  },
+  {
+    "portalId": 67270569,
+    "id": "VolneMisto/67270569",
+    "referencniCislo": "17907730758",
+    "azylant": false,
+    "cizinecMimoEu": false,
+    "datumVlozeni": "2026-06-24T00:00:00.000Z",
+    "datumZmeny": "2026-08-20T21:14:40.000Z",
+    "mesicniMzdaDo": 50000,
+    "mesicniMzdaOd": 35000,
+    "modraKarta": false,
+    "pocetHodinTydne": null,
+    "pocetMist": 1,
+    "pozadovanaProfese": {
+      "cs": "Řidiči  B+E v mezinárodní dopravě (dodávka+přívěs)"
+    },
+    "statniSpravaSamosprava": false,
+    "terminUkonceniPracovnihoPomeru": null,
+    "terminZahajeniPracovnihoPomeru": "2026-09-15",
+    "souhlasAgenturyAgentura": false,
+    "souhlasAgenturyUzivatel": false,
+    "upresnujiciInformace": {
+      "cs": "Požadujeme: minimálně základní vzdělání, řidičské oprávnění sk. B+E, praxe v řízení dodávky s přívěsem výhodou, spolehlivost, samostatnost, zodpovědný přístup ke svěřené technice a nákladu."
+    },
+    "urlAdresa": null,
+    "zamestnaneckaKarta": false,
+    "expirace": null,
+    "minPozadovaneVzdelani": {
+      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
+    },
+    "smennost": {
+      "id": "Smennost/pruznaPd"
+    },
+    "typMzdy": {
+      "id": "TypMzdy/mesic"
+    },
+    "zverejnovat": {
+      "id": "ZverejnovatVpm/ano"
+    },
+    "mistoVykonuPrace": {
+      "typMistaVykonuPrace": {
+        "id": "TypMistaVykonuPrace/adrprov"
+      },
+      "obec": null,
+      "okresy": null,
+      "adresaText": null,
+      "pracoviste": [
+        {
+          "email": null,
+          "nazev": "DH delivery s.r.o.",
+          "telefon": null,
+          "adresa": {
+            "cisloDomovni": 760,
+            "cisloOrientacni": null,
+            "dodatekAdresy": null,
+            "kodAdresnihoMista": 27473465,
+            "psc": null,
+            "typCislaDomovniho": {
+              "id": "TypStavebnihoObjektu/1"
+            },
+            "kraj": {
+              "id": "Kraj/124"
+            },
+            "okres": {
+              "id": "Okres/3805"
+            },
+            "obec": {
+              "id": "Obec/500852"
+            },
+            "mestskyObvodMestskaCast": null,
+            "mestskyObvodVPraze": null,
+            "castObce": {
+              "id": "CastObce/6432"
+            },
+            "ulice": null
+          }
+        }
+      ]
+    },
+    "zamestnavatel": {
+      "ico": "29395747",
+      "nazev": "DH delivery s.r.o."
+    },
+    "profeseCzIsco": {
+      "id": "CzIsco/83221"
+    },
+    "pracovnePravniVztahy": [
+      {
+        "id": "PracovnepravniVztah/plny"
+      }
+    ],
+    "vhodnostiPracovnihoMista": [
+      {
+        "id": "VhodnostProTypZamestnance/zdravi"
+      }
+    ],
+    "kontaktniPracoviste": {
+      "id": "KontaktniPracoviste/OLA"
+    },
+    "vyhodyVolnehoMista": null,
+    "pozadovanaDovednost": [
+      {
+        "dovednost": {
+          "id": "Dovednost/95"
+        },
+        "popis": "Řidičský průkaz - řízení dodávky s přívěsem - skupina B+E"
       }
     ],
     "pozadovanaJazykovaZnalost": null,
@@ -49164,154 +49930,6 @@
           "nazevCastiObce": null,
           "ulice": {
             "nazev": "Vodňanská"
-          }
-        }
-      }
-    }
-  },
-  {
-    "portalId": 67259845,
-    "id": "VolneMisto/67259845",
-    "referencniCislo": "33151560797",
-    "azylant": false,
-    "cizinecMimoEu": true,
-    "datumVlozeni": "2026-05-14T00:00:00.000Z",
-    "datumZmeny": "2026-07-23T22:46:48.000Z",
-    "mesicniMzdaDo": null,
-    "mesicniMzdaOd": 22400,
-    "modraKarta": false,
-    "pocetHodinTydne": 40,
-    "pocetMist": 3,
-    "pozadovanaProfese": {
-      "cs": "Řidiči os. a malých dodáv. automobilů (kromě taxi a ř. ZDS)"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-06-01",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "kontakt - n2o.info@seznam.cz\n\n\nŘP - B"
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": true,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/bezVzdel"
-    },
-    "smennost": {
-      "id": "Smennost/deleneSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/obec"
-      },
-      "obec": {
-        "id": "Obec/554782"
-      },
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "N2O s.r.o. - PRAHA",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": null,
-            "cisloOrientacni": null,
-            "dodatekAdresy": "Praha",
-            "kodAdresnihoMista": null,
-            "psc": null,
-            "typCislaDomovniho": null,
-            "kraj": {
-              "id": "Kraj/19"
-            },
-            "okres": null,
-            "obec": {
-              "id": "Obec/554782"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": null,
-            "nazevCastiObce": null,
-            "ulice": null
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "29496578",
-      "nazev": "N2O s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/plny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/ABA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "n2o.info@seznam.cz",
-        "telefon": null,
-        "jmeno": null,
-        "prijmeni": "Adm",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "N2O s.r.o.",
-        "adresa": {
-          "cisloDomovni": 689,
-          "cisloOrientacni": "7",
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 22181172,
-          "psc": "16000",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/19"
-          },
-          "okres": null,
-          "obec": {
-            "id": "Obec/554782"
-          },
-          "mestskyObvodMestskaCast": {
-            "id": "MestskyObvodMestskaCast/500178"
-          },
-          "mestskyObvodVPraze": {
-            "id": "MestskyObvodVPraze/60"
-          },
-          "castObce": {
-            "id": "CastObce/490024"
-          },
-          "nazevCastiObce": null,
-          "ulice": {
-            "nazev": "Uralská"
           }
         }
       }
@@ -58863,133 +59481,6 @@
     }
   },
   {
-    "portalId": 67259693,
-    "id": "VolneMisto/67259693",
-    "referencniCislo": "33151120708",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-05-14T00:00:00.000Z",
-    "datumZmeny": "2026-05-19T22:05:59.000Z",
-    "mesicniMzdaDo": 350,
-    "mesicniMzdaOd": 300,
-    "modraKarta": false,
-    "pocetHodinTydne": null,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "Řidiči osobních a malých dodávkových automobilů"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-06-01",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "KONTAKT - Vasyl Dordyay, tel.: +420 777 703 405, e-mail: dvdalkstavsro@gmail.com\n- volat v 7:00 hod - 19:00 hod.\n\nRozsah práce cca 5 hodin denně, podle potřeby - Praha a okolí."
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/jednoSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/hod"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "D+V DALK stav s.r.o., Praha, Střední Čechy",
-          "telefon": null,
-          "adresa": null
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "05418984",
-      "nazev": "D+V DALK stav s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/dpp"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/ABA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "dvdalkstavsro@gmail.com",
-        "telefon": "+420 777 703 405",
-        "jmeno": null,
-        "prijmeni": "Vasyl Dordyay",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "D+V DALK stav s.r.o.",
-        "adresa": {
-          "cisloDomovni": 778,
-          "cisloOrientacni": "49",
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 22437258,
-          "psc": "19300",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/19"
-          },
-          "okres": null,
-          "obec": {
-            "id": "Obec/554782"
-          },
-          "mestskyObvodMestskaCast": {
-            "id": "MestskyObvodMestskaCast/538213"
-          },
-          "mestskyObvodVPraze": {
-            "id": "MestskyObvodVPraze/94"
-          },
-          "castObce": {
-            "id": "CastObce/43770"
-          },
-          "nazevCastiObce": null,
-          "ulice": {
-            "nazev": "Náchodská"
-          }
-        }
-      }
-    }
-  },
-  {
     "portalId": 67259151,
     "id": "VolneMisto/67259151",
     "referencniCislo": "33138780756",
@@ -59129,299 +59620,6 @@
           "mestskyObvodVPraze": null,
           "castObce": {
             "id": "CastObce/53279"
-          },
-          "nazevCastiObce": null,
-          "ulice": null
-        }
-      }
-    }
-  },
-  {
-    "portalId": 67258623,
-    "id": "VolneMisto/67258623",
-    "referencniCislo": "33129440723",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-05-15T00:00:00.000Z",
-    "datumZmeny": "2026-05-15T20:17:32.000Z",
-    "mesicniMzdaDo": null,
-    "mesicniMzdaOd": 26880,
-    "modraKarta": false,
-    "pocetHodinTydne": null,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "ŘIDIČ sk. B NA ROZVOZ NEALKO NÁPOJŮ PO JIŽNÍCH ČECHÁCH (m/ž)"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": "2026-08-31",
-    "terminZahajeniPracovnihoPomeru": "2026-05-15",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "Hledáme zaměstnance na pozici řidič sk.B rozvoz nealko nápojů po Jižních Čechách . \nMzda: základ 26.880.- + osobní ohodnocení , prémie za odvozené zboží ( v čistém okolo 30.000.- i více )\nZam. výhody: 20 dní dovolené; celoroční pitný režim pro řidiče + možnost vzít i pro rodinu; \nmožnost servisu osobního vozidla + pneuservis; pracovní doba pružná , dle plánu rozvozu , flexibilní \nJedná se o fyzicky náročnou práci - roznos sudů, přepravek, balíků \n- práce s hotovostí\n- po domluvě možnost DPP/DPČ\nV případě zájmu kontaktovat zaměstnavatele telefonicky nebo e-mailem."
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/pruznaPd"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/adrprov"
-      },
-      "obec": null,
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "Pavla Marková - Hosín",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": 93,
-            "cisloOrientacni": null,
-            "dodatekAdresy": null,
-            "kodAdresnihoMista": 16506642,
-            "psc": null,
-            "typCislaDomovniho": {
-              "id": "TypStavebnihoObjektu/1"
-            },
-            "kraj": {
-              "id": "Kraj/35"
-            },
-            "okres": {
-              "id": "Okres/3301"
-            },
-            "obec": {
-              "id": "Obec/544523"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": {
-              "id": "CastObce/45535"
-            },
-            "ulice": null
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "09103546",
-      "nazev": "Pavla Marková"
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/plny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/CBA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "dopravapodlahova@post.cz",
-        "telefon": "778 040 900",
-        "jmeno": "Pavla",
-        "prijmeni": "Podlahová",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "Pavla Marková",
-        "adresa": {
-          "cisloDomovni": 5,
-          "cisloOrientacni": null,
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 785385,
-          "psc": "38411",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/35"
-          },
-          "okres": {
-            "id": "Okres/3306"
-          },
-          "obec": {
-            "id": "Obec/550418"
-          },
-          "mestskyObvodMestskaCast": null,
-          "mestskyObvodVPraze": null,
-          "castObce": {
-            "id": "CastObce/91227"
-          },
-          "nazevCastiObce": null,
-          "ulice": null
-        }
-      }
-    }
-  },
-  {
-    "portalId": 67258600,
-    "id": "VolneMisto/67258600",
-    "referencniCislo": "33128660746",
-    "azylant": false,
-    "cizinecMimoEu": false,
-    "datumVlozeni": "2026-05-15T00:00:00.000Z",
-    "datumZmeny": "2026-05-15T20:04:00.000Z",
-    "mesicniMzdaDo": 35000,
-    "mesicniMzdaOd": 30000,
-    "modraKarta": false,
-    "pocetHodinTydne": 40,
-    "pocetMist": 1,
-    "pozadovanaProfese": {
-      "cs": "ŘIDIČ / ŘIDIČKA DODÁVKOVÉHO VOZIDLA SK. B do 3,5 tuny"
-    },
-    "statniSpravaSamosprava": false,
-    "terminUkonceniPracovnihoPomeru": null,
-    "terminZahajeniPracovnihoPomeru": "2026-05-22",
-    "souhlasAgenturyAgentura": false,
-    "souhlasAgenturyUzivatel": false,
-    "upresnujiciInformace": {
-      "cs": "Náplň práce: přeprava zásilek dodávkovým vozidlem do 3,5 t\npracovní doba pondělí - pátek\nNabízíme: příspěvek na cestu do zaměstnání, placená školení, firemní telefon s neomezeným voláním a 20GB dat internetu\n"
-    },
-    "urlAdresa": null,
-    "zamestnaneckaKarta": false,
-    "expirace": null,
-    "minPozadovaneVzdelani": {
-      "id": "VzdelaniDetailniKategorie/zaklPraktSkol"
-    },
-    "smennost": {
-      "id": "Smennost/jednoSm"
-    },
-    "typMzdy": {
-      "id": "TypMzdy/mesic"
-    },
-    "zverejnovat": {
-      "id": "ZverejnovatVpm/ano"
-    },
-    "mistoVykonuPrace": {
-      "typMistaVykonuPrace": {
-        "id": "TypMistaVykonuPrace/obec"
-      },
-      "obec": {
-        "id": "Obec/569810"
-      },
-      "okresy": null,
-      "adresaText": null,
-      "pracoviste": [
-        {
-          "email": null,
-          "nazev": "Dynamic Cargo Solutions s.r.o. - obec Hradec Králové",
-          "telefon": null,
-          "adresa": {
-            "cisloDomovni": null,
-            "cisloOrientacni": null,
-            "dodatekAdresy": "Hradec Králové",
-            "kodAdresnihoMista": null,
-            "psc": null,
-            "typCislaDomovniho": null,
-            "kraj": {
-              "id": "Kraj/86"
-            },
-            "okres": {
-              "id": "Okres/3602"
-            },
-            "obec": {
-              "id": "Obec/569810"
-            },
-            "mestskyObvodMestskaCast": null,
-            "mestskyObvodVPraze": null,
-            "castObce": null,
-            "nazevCastiObce": null,
-            "ulice": null
-          }
-        }
-      ]
-    },
-    "zamestnavatel": {
-      "ico": "01412353",
-      "nazev": "Dynamic Cargo Solutions s.r.o."
-    },
-    "profeseCzIsco": {
-      "id": "CzIsco/83221"
-    },
-    "pracovnePravniVztahy": [
-      {
-        "id": "PracovnepravniVztah/plny"
-      }
-    ],
-    "vhodnostiPracovnihoMista": [
-      {
-        "id": "VhodnostProTypZamestnance/zdravi"
-      }
-    ],
-    "kontaktniPracoviste": {
-      "id": "KontaktniPracoviste/HKA"
-    },
-    "vyhodyVolnehoMista": null,
-    "pozadovanaDovednost": null,
-    "pozadovanaJazykovaZnalost": null,
-    "pozadovanePovolani": null,
-    "pozadovaneVzdelani": null,
-    "prvniKontaktSeZamestnavatelem": {
-      "komuSeHlasit": {
-        "email": "doprava@dcseu.cz",
-        "telefon": "775 605 040",
-        "jmeno": null,
-        "prijmeni": "Toman",
-        "titulPredJmenem": null,
-        "titulZaJmenem": null,
-        "poziceVeSpolecnosti": null
-      },
-      "kdeSeHlasit": {
-        "email": null,
-        "telefon": null,
-        "mistoKontaktu": "Dynamic Cargo Solutions s.r.o.",
-        "adresa": {
-          "cisloDomovni": 1,
-          "cisloOrientacni": null,
-          "dodatekAdresy": null,
-          "kodAdresnihoMista": 15796892,
-          "psc": "50327",
-          "typCislaDomovniho": {
-            "id": "TypStavebnihoObjektu/1"
-          },
-          "kraj": {
-            "id": "Kraj/86"
-          },
-          "okres": {
-            "id": "Okres/3602"
-          },
-          "obec": {
-            "id": "Obec/570656"
-          },
-          "mestskyObvodMestskaCast": null,
-          "mestskyObvodVPraze": null,
-          "castObce": {
-            "id": "CastObce/132934"
           },
           "nazevCastiObce": null,
           "ulice": null
